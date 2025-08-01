@@ -1,0 +1,104 @@
+Create a premium-quality React + Tailwind CSS web page for a Computer Networks learning platform by Sri Shanmugha Institute of Engineering and Technology. This page should look high-end, sleek, and modern like leading edtech platforms (e.g., Coursera, Notion, or Duolingo).
+
+🌟 Overall Look & Feel:
+Use Glassmorphism or Neumorphism card design
+
+Smooth transitions, hover effects, and modern shadows
+
+Use elegant fonts like Poppins, Inter, or Sora
+
+Soft color gradients (e.g., blue-violet, cyan-lime)
+
+Fully responsive, mobile-first layout
+
+Sticky top nav bar, and floating chat button
+
+🔝 Header:
+Centered Institute Name: "Sri Shanmugha Institute of Engineering and Technology"
+
+Subheading: “Computer Networks – Smart Learning Portal”
+
+Optional wave-style background or subtle animation
+
+📘 Subject Info Panel (Left):
+Card with:
+
+Subject Name, Subject Code, Credits
+
+Elegant icons for each (🎓, 🧮, 💼)
+
+Light shadow, rounded glass card
+
+🧑‍🏫 Faculty Info Card (Right):
+Profile photo
+
+Name, Department, Designation
+
+LinkedIn icon (clickable)
+
+Soft animation on hover
+
+📌 Application of Subject Section:
+Scrollable or expandable info box
+
+Use a light-colored card with border and icons
+
+Animated expand/collapse for mobile
+
+📚 Units Grid:
+Display Unit I to Unit V as premium cards
+
+Each includes:
+
+PDF, PPT, Question Bank download buttons
+
+Hoverable glowing effects or subtle 3D lift
+
+Below each card, a glowing “❓ Ask AI Tutor” button
+
+Chat icon opens the chatbox instantly or scrolls to it
+
+📥 Download All Section:
+Horizontal block with bold download buttons:
+
+Download All PDFs / PPTs / Question Banks / Important Questions
+
+Use badge or chip style buttons with icons (📄, 📊, ❗)
+
+🤖 AI Chatbot Panel:
+Elegant sticky/floating chatbot
+
+“Ask CN AI Tutor” title
+
+Typing animation, response thread
+
+Example prompts
+
+Support for English, Telugu, Malayalam (toggle dropdown)
+
+Future-ready mic button (disabled for now)
+
+⭐ Feedback Block (at bottom):
+Star rating system (1–5)
+
+Emoji support (happy, confused, frustrated)
+
+Textarea for feedback
+
+Submit button with success toast popup
+
+🌗 Design Features:
+Toggle for Dark / Light Mode
+
+Use Framer Motion for animations
+
+Add minimalistic scroll animations (AOS or Motion)
+
+Include floating “Back to Top” button
+
+✅ Tech Stack:
+React.js + Tailwind CSS
+
+Optional: Framer Motion or Headless UI
+
+No backend for now (static/dummy data okay)
